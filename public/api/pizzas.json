@@ -1,0 +1,23 @@
+[
+  {
+    "id": "p001",
+    "name": "Pizza Napolitana",
+    "desc": "Masa delgada con salsa de tomate y albahaca fresca.",
+    "price": 8500,
+    "img": "https://picsum.photos/200/200?1"
+  },
+  {
+    "id": "p002",
+    "name": "Pizza Pepperoni",
+    "desc": "Clásica pizza con pepperoni y mucho queso.",
+    "price": 9500,
+    "img": "https://picsum.photos/200/200?2"
+  },
+  {
+    "id": "p003",
+    "name": "Pizza Vegetariana",
+    "desc": "Con champiñones, pimientos, aceitunas y espinaca.",
+    "price": 9000,
+    "img": "https://picsum.photos/200/200?3"
+  }
+]
